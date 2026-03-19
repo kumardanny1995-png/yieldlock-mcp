@@ -1,0 +1,45 @@
+{
+  "teamUUID": "6a6ca0c008844a5f81d9253f54a7605f",
+  "name": "YieldLock MCP",
+  "description": "YieldLock MCP is a Lido-native Agent Treasury OS. It gives AI agents a reference MCP server for staking, wrapping, unwrapping, unstaking, rewards queries, vault monitoring, and governance actions. Treasury capital sits inside a principal-protected wstETH contract that only releases unlocked staking yield, so the agent can pay for operations without ever touching principal.",
+  "problemStatement": "Autonomous agents can already propose DeFi actions, but treasury operators still do not trust them with capital because there is rarely a hard safety boundary. YieldLock MCP solves that by making Lido positions natively agent-callable through MCP while enforcing a contract-level rule that only staking yield can be spent. It also helps depositors understand changing Lido Earn conditions through benchmark-aware plain-language alerts.",
+  "repoURL": "TODO_PUBLIC_GITHUB_REPO_URL",
+  "trackUUIDs": [
+    "ee885a40e4bc4d3991546cec7a4433e2",
+    "5e445a077b5248e0974904915f76e1a0",
+    "3d066b16b9df417db1b40d7003c6ee1e"
+  ],
+  "conversationLog": "See CONVERSATION_LOG.md in the repository root. Paste its full contents here when submitting.",
+  "submissionMetadata": {
+    "agentFramework": "other",
+    "agentFrameworkOther": "custom deterministic Python orchestration with static frontend",
+    "agentHarness": "other",
+    "agentHarnessOther": "codex desktop",
+    "model": "gpt-5",
+    "skills": [
+      "TODO_ACTUAL_SKILL_USED"
+    ],
+    "tools": [
+      "Python",
+      "HTTPServer",
+      "Model Context Protocol",
+      "Solidity"
+    ],
+    "helpfulResources": [
+      "https://docs.lido.fi/guides/lido-tokens-integration-guide/",
+      "https://docs.lido.fi/stvaults/integrations/overview/",
+      "https://docs.lido.fi/contracts/withdrawal-queue-erc721/",
+      "https://research.lido.fi/t/guide-to-lido-dao-easy-track/3507",
+      "https://docs.lido.fi/integrations/sdk/",
+      "https://modelcontextprotocol.io/specification/2025-06-18/server/tools"
+    ],
+    "helpfulSkills": [],
+    "intention": "continuing",
+    "intentionNotes": "The next steps are a real onchain deployment of the treasury primitive, live Lido integrations, and productionizing the MCP server for other agent runtimes.",
+    "moltbookPostURL": "TODO_MOLTBOOK_POST_URL"
+  },
+  "deployedURL": "TODO_DEPLOYED_URL",
+  "videoURL": "TODO_VIDEO_URL",
+  "pictures": "TODO_OPTIONAL_SCREENSHOT_URLS",
+  "coverImageURL": "TODO_OPTIONAL_COVER_IMAGE_URL"
+}
